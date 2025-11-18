@@ -43,6 +43,7 @@ pip install -r requirements.txt
 
 ### 2. Run MyPy Type Checking
 
+**No issues**
 ```bash
 mypy app/
 ```
@@ -52,6 +53,7 @@ mypy app/
 Success: no issues found in 4 source files
 ```
 
+**With issues / errors**
 ```bash
 mypy mypy_tests/
 ```
@@ -141,9 +143,9 @@ This project is open source and available under the MIT License.
 
 ## 📬 Contact & Social
 
-- **GitHub:** [@devputers](https://github.com/devputers-captain)
-- **Medium:** Read the [full blog post](https://medium.com/@devputers/how-mypy-saved-my-python-app-from-production-disasters-cde765bc14e3)
-- **LinkedIn:** Share this [LinkedIn post]()
+- **GitHub:** [Devputers](https://github.com/devputers-captain)
+- **Medium:** Read the [Full blog post](https://medium.com/@devputers/how-mypy-saved-my-python-app-from-production-disasters-cde765bc14e3)
+- **LinkedIn:** Share this [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7396527006185779200)
 
 **Remember:** The best debugger is the one that prevents bugs from happening in the first place. 🐛➡️✅
 
